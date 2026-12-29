@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="1200" height="400" role="img" aria-labelledby="title desc">
+  <title id="title">Arnav Nethula</title>
+  <desc id="desc">ANETHULA · Backend and AI engineer</desc>
+  <defs>
+    <radialGradient id="night" r="68%">
+      <stop stop-color="#1a1643"/>
+      <stop offset=".72" stop-color="#0a0a20"/>
+      <stop offset="1" stop-color="#060815"/>
+    </radialGradient>
+    <linearGradient id="spectrum" gradientUnits="userSpaceOnUse" x1="0" x2="720" spreadMethod="repeat">
+      <stop stop-color="#80eaff"/>
+      <stop offset=".24" stop-color="#a48aff"/>
+      <stop offset=".47" stop-color="#82abff"/>
+      <stop offset=".72" stop-color="#52ffd0"/>
+      <stop offset="1" stop-color="#80eaff"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="720 0" dur="8s" repeatCount="indefinite"/>
+    </linearGradient>
+    <filter id="bloom" x="-30%" y="-60%" width="160%" height="220%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <path id="frame" d="M62 24H450L466 33H734L750 24H1138L1176 62V338L1138 376H750L734 367H466L450 376H62L24 338V62Z"/>
+    <g id="rail" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round">
+      <path opacity=".48" d="M117 25V81L153 117V146L103 196V237L154 288V330L175 351V375"/>
+      <path opacity=".35" d="M78 25V97L123 142 65 200V268L107 310V375"/>
+      <path class="signal" d="M117 25V81L153 117V146L103 196V237L154 288V330L175 351V375"/>
+      <path d="M50 100V73L74 49H100M50 300V327L74 351H100" opacity=".85"/>
+      <g fill="#090c22">
+        <circle cx="153" cy="117" r="5"/><circle cx="103" cy="237" r="5"/>
+        <circle cx="65" cy="200" r="3"/><circle cx="154" cy="330" r="3"/>
+      </g>
+    </g>
+    <g id="stars">
+      <circle cx="220" cy="98" r="1.7"/><circle cx="289" cy="153" r="1"/>
+      <circle cx="353" cy="70" r="1"/><circle cx="507" cy="98" r="1.4"/>
+      <circle cx="643" cy="60" r="1"/><circle cx="842" cy="125" r="1.5"/>
+      <circle cx="971" cy="76" r="1.5"/><circle cx="922" cy="152" r=".9"/>
+      <circle cx="194" cy="270" r="1"/><circle cx="323" cy="317" r="1.8"/>
+      <circle cx="999" cy="204" r="1.5"/><circle cx="700" cy="342" r=".9"/>
+    </g>
+    <text id="name" x="600" y="240" font-size="96" font-weight="800" letter-spacing="5">Arnav Nethula</text>
+  </defs>
+  <style>
+    .signal { stroke-dasharray: 54 414; animation: flow 5s linear infinite }
+    .dash { animation: march 1.6s linear infinite }
+    .drift { animation: hover 6s ease-in-out infinite }
+    .stars { animation: shimmer 4s ease-in-out infinite alternate }
+    .late { animation-delay: -3s }
+    @keyframes flow { to { stroke-dashoffset: -468 } }
+    @keyframes march { to { stroke-dashoffset: -48 } }
+    @keyframes hover { 50% { transform: translateY(-5px) } }
+    @keyframes shimmer { from { opacity: .25 } to { opacity: .9 } }
+    @media (prefers-reduced-motion: reduce) {
+      .signal, .dash, .drift, .stars { animation: none }
+      .color { display: none }
+    }
+  </style>
+  <rect width="1200" height="400" rx="30" fill="url(#night)"/>
+  <use href="#stars" class="stars" fill="#c0efff"/>
+  <use href="#stars" class="stars late" transform="rotate(180 600 200)" fill="#b09fff"/>
+  <use href="#rail" color="#51ebff"/>
+  <use href="#rail" color="#aa84ff" transform="translate(1200 0) scale(-1 1)"/>
+  <g fill="none" stroke="#84ceff">
+    <use href="#frame" stroke-width="5" opacity=".55" filter="url(#bloom)"/>
+    <use href="#frame" stroke-width="2"/>
+    <use href="#frame" class="color" stroke="url(#spectrum)" stroke-width="2.5"/>
+  </g>
+  <g class="drift" text-anchor="middle" font-family="'Trebuchet MS', 'Segoe UI', Arial, sans-serif">
+    <text x="600" y="131" font-size="17" letter-spacing="7" font-weight="bold" fill="#5fffd3">‹ ANETHULA ›</text>
+    <use href="#name" fill="#768cff" opacity=".42" filter="url(#bloom)"/>
+    <use href="#name" fill="#96e5ff"/>
+    <use href="#name" class="color" fill="url(#spectrum)"/>
+    <path class="dash" d="M370 268H830" stroke="#6bddec" stroke-width="2" stroke-linecap="round" stroke-dasharray="13 11"/>
+    <text x="600" y="313" fill="#d0ebff" font-size="21" letter-spacing="4">Backend and AI engineer</text>
+  </g>
+</svg>
