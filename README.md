@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://www.gitskins.com/api/readme-reference/hero?username=anethula&theme=neon&role=Backend%20and%20AI%20engineer&location=New%20Jersey&v=readme-reference-2" width="100%" alt="Arnav Nethula profile banner" />
+<img src="./profile-banner.svg" width="100%" alt="Arnav Nethula profile banner" />
 
 <br/>
 
